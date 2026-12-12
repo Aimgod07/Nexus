@@ -16,7 +16,7 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: macos-15
     timeout-minutes: 30
-    environment: ${ inputs.upload && 'testflight' || 'testflight-check' }}
+    environment: ${{ inputs.upload && 'testflight' || 'testflight-check' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -37,19 +37,19 @@ jobs:
               env.write('DEVELOPER_DIR=' + app + '/Contents/Developer\n')
           PY
       - name: Check unsigned release build
-        if: ${ !inputs.upload }}
+        if: ${{ !inputs.upload }}
         run: |
           xcodebuild -version
           xcodebuild -project ios/NEXUS.xcodeproj -scheme NEXUS -configuration Release -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build
       - name: Archive and upload signed build
         if: inputs.upload
         env:
-          APPLE_TEAM_ID: ${ vars.APPLE_TEAM_ID }}
-          BUNDLE_ID: ${ vars.NEXUS_BUNDLE_ID }}
-          API_ORIGIN: ${ vars.NEXUS_API_ORIGIN }}
-          KEY_ID: ${ secrets.ASC_KEY_ID }}
-          ISSUER_ID: ${ secrets.ASC_ISSUER_ID }}
-          PRIVATE_KEY: ${ secrets.ASC_PRIVATE_KEY }}
+          APPLE_TEAM_ID: ${{ vars.APPLE_TEAM_ID }}
+          BUNDLE_ID: ${{ vars.NEXUS_BUNDLE_ID }}
+          API_ORIGIN: ${{ vars.NEXUS_API_ORIGIN }}
+          KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
         run: |
           set -euo pipefail
           for setting in APPLE_TEAM_ID BUNDLE_ID KEY_ID ISSUER_ID PRIVATE_KEY; do
