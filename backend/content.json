@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "cp-binary-lifting",
+      "course": "cp",
+      "title": "Binary lifting",
+      "chapter": "Advanced structures",
+      "level": "Advanced",
+      "body": "Precompute each vertex’s ancestor at distances 1, 2, 4 and so on. To climb k edges, combine jumps for the set bits of k. Make the root its own parent so every table entry has a value.",
+      "code": "up = [parent[:]]\nfor _ in range(1, len(parent).bit_length()):\n    prev = up[-1]\n    up.append([prev[prev[v]] for v in range(len(parent))])",
+      "exercise": "Answer ancestor queries on a chain of eight vertices. Compare each result with a direct walk.",
+      "question": "Which jumps move a node up 13 edges?",
+      "answer": "8, 4 and 1",
+      "choices": [
+        "8, 4 and 1",
+        "8, 2 and 1"
+      ],
+      "source": "https://cp-algorithms.com/graph/lca_binary_lifting.html"
+    }
+  ]
+}

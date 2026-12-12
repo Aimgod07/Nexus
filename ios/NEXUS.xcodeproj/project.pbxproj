@@ -1,0 +1,47 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
+00000000000000000000006C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Push.swift; sourceTree = "<group>"; };
+0000000000000000000000D0 = {isa = PBXBuildFile; fileRef = 00000000000000000000006C; };
+00000000000000000000012D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NexusUITests/AcademyUITests.swift; sourceTree = SOURCE_ROOT; };
+00000000000000000000012E = {isa = PBXBuildFile; fileRef = 00000000000000000000012D; };
+00000000000000000000012F = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = NexusUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+000000000000000000000130 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000012E,); runOnlyForDeploymentPostprocessing = 0; };
+000000000000000000000131 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+000000000000000000000132 = {isa = PBXContainerItemProxy; containerPortal = 000000000000000000000001; proxyType = 1; remoteGlobalIDString = 000000000000000000000002; remoteInfo = NEXUS; };
+000000000000000000000133 = {isa = PBXTargetDependency; target = 000000000000000000000002; targetProxy = 000000000000000000000132; };
+000000000000000000000134 = {isa = XCConfigurationList; buildConfigurations = (000000000000000000000135,000000000000000000000136,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+000000000000000000000135 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = org.nexusacademy.NexusUITests; PRODUCT_NAME = NexusUITests; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = NEXUS; }; };
+000000000000000000000136 = {isa = XCBuildConfiguration; name = Release; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = org.nexusacademy.NexusUITests; PRODUCT_NAME = NexusUITests; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = NEXUS; }; };
+00000000000000000000012C = {isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000134; buildPhases = (000000000000000000000130,000000000000000000000131,); buildRules = (); dependencies = (000000000000000000000133,); name = NexusUITests; productName = NexusUITests; productReference = 00000000000000000000012F; productType = "com.apple.product-type.bundle.ui-testing"; };
+000000000000000000000064 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NexusApp.swift"; sourceTree = "<group>"; };
+000000000000000000000065 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Cloud.swift"; sourceTree = "<group>"; };
+000000000000000000000066 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AcademyBridge.swift"; sourceTree = "<group>"; };
+000000000000000000000067 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StudyPlayer.swift"; sourceTree = "<group>"; };
+000000000000000000000068 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+000000000000000000000069 = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+00000000000000000000006A = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+00000000000000000000006B = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "AppleSignIn.entitlements"; sourceTree = "<group>"; };
+0000000000000000000000C8 = {isa = PBXBuildFile; fileRef = 000000000000000000000064; };
+0000000000000000000000C9 = {isa = PBXBuildFile; fileRef = 000000000000000000000065; };
+0000000000000000000000CA = {isa = PBXBuildFile; fileRef = 000000000000000000000066; };
+0000000000000000000000CB = {isa = PBXBuildFile; fileRef = 000000000000000000000067; };
+0000000000000000000000CC = {isa = PBXBuildFile; fileRef = 000000000000000000000068; };
+0000000000000000000000CD = {isa = PBXBuildFile; fileRef = 000000000000000000000069; };
+00000000000000000000006E = {isa = PBXFileReference; lastKnownFileType = folder; name = web; path = ../web; sourceTree = SOURCE_ROOT; };
+0000000000000000000000D2 = {isa = PBXBuildFile; fileRef = 00000000000000000000006E; };
+00000000000000000000006F = {isa = PBXFileReference; explicitFileType = wrapper.application; path = NEXUS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+00000000000000000000000A = {isa = PBXGroup; children = (00000000000000000000012D,00000000000000000000000B,00000000000000000000006E,00000000000000000000000C,); sourceTree = "<group>"; };
+00000000000000000000000B = {isa = PBXGroup; path = Nexus; children = (00000000000000000000006C,000000000000000000000064,000000000000000000000065,000000000000000000000066,000000000000000000000067,000000000000000000000068,000000000000000000000069,00000000000000000000006A,00000000000000000000006B,); sourceTree = "<group>"; };
+00000000000000000000000C = {isa = PBXGroup; name = Products; children = (00000000000000000000006F,00000000000000000000012F,); sourceTree = "<group>"; };
+000000000000000000000014 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (0000000000000000000000D0,0000000000000000000000C8,0000000000000000000000C9,0000000000000000000000CA,0000000000000000000000CB,); runOnlyForDeploymentPostprocessing = 0; };
+000000000000000000000015 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (0000000000000000000000CC,0000000000000000000000CD,0000000000000000000000D2,); runOnlyForDeploymentPostprocessing = 0; };
+000000000000000000000016 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+000000000000000000000002 = {isa = PBXNativeTarget; buildConfigurationList = 00000000000000000000001F; buildPhases = (000000000000000000000014,000000000000000000000016,000000000000000000000015,); buildRules = (); dependencies = (); name = NEXUS; productName = NEXUS; productReference = 00000000000000000000006F; productType = "com.apple.product-type.application"; };
+000000000000000000000001 = {isa = PBXProject; attributes = {LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600;}; buildConfigurationList = 00000000000000000000001E; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en,Base,); mainGroup = 00000000000000000000000A; productRefGroup = 00000000000000000000000C; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000002,00000000000000000000012C,); };
+000000000000000000000028 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {CLANG_ENABLE_MODULES = YES; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = "17.0"; SWIFT_VERSION = 5.0; ENABLE_USER_SCRIPT_SANDBOXING = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone";}; };
+000000000000000000000029 = {isa = XCBuildConfiguration; name = Release; buildSettings = {CLANG_ENABLE_MODULES = YES; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = "17.0"; SWIFT_VERSION = 5.0; ENABLE_USER_SCRIPT_SANDBOXING = YES; SWIFT_OPTIMIZATION_LEVEL = "-O";}; };
+00000000000000000000002A = {isa = XCBuildConfiguration; name = Debug; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Nexus/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = org.nexusacademy.Nexus; PRODUCT_NAME = NEXUS; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";}; };
+00000000000000000000002B = {isa = XCBuildConfiguration; name = Release; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Nexus/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = org.nexusacademy.Nexus; PRODUCT_NAME = NEXUS; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";}; };
+00000000000000000000001E = {isa = XCConfigurationList; buildConfigurations = (000000000000000000000028,000000000000000000000029,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+00000000000000000000001F = {isa = XCConfigurationList; buildConfigurations = (00000000000000000000002A,00000000000000000000002B,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+}; rootObject = 000000000000000000000001; }

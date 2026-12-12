@@ -1,0 +1,24 @@
+CREATE TABLE IF NOT EXISTS users (
+ id TEXT PRIMARY KEY,
+ email TEXT UNIQUE,
+ apple_sub TEXT UNIQUE,
+ credential TEXT,
+ revision INTEGER NOT NULL DEFAULT 0,
+ workspace TEXT
+);
+CREATE TABLE IF NOT EXISTS sessions (
+ digest TEXT PRIMARY KEY,
+ user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+ expires BIGINT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS sessions_user ON sessions(user_id);
+CREATE TABLE IF NOT EXISTS quotas (
+ key TEXT PRIMARY KEY,
+ bucket BIGINT NOT NULL,
+ count INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS nonces (
+ digest TEXT PRIMARY KEY,
+ expires BIGINT NOT NULL
+);
+
